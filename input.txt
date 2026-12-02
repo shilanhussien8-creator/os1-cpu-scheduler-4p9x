@@ -1,0 +1,8 @@
+# group 4P9X - algorithm: SJF
+# name arrival burst priority
+P1 0 2 4
+P2 1 4 1
+P3 4 5 3
+P4 7 4 3
+P5 8 7 5
+P6 10 1 5
